@@ -1,0 +1,41 @@
+<!DOCTYPE html>  <!--escoger el tipo de html-->
+<html lang="en"> <!--lang="en" para español y no problema con ñ-->
+
+<head>
+    <meta charset="UTF-8"> <!-- meta es como abrir una vetana para que te guarde cosas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- es abre o pone links-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>JS Game</title>
+</head>
+
+<body>
+    <div class="container"> <!-- div dediferenciador de clases, diferencias clases en especifico a las q necesitas volver
+    por ejemplo, cuando asocias tu html con otra pagina, y necesitas un codigo en especifico, pones en css solo el nombre del div
+    osea su nombre que vas a tunear,
+    es como abrir una carpeta y funciona como su propio bloque de codigo--
+    div class="container" este es el div principal y contiene a todas las siguientes
+        los div funcionan deforma individual -->
+        <div class="container__contenido"> !-- 
+            <img src="./img/robot.png" alt="Robot" class="container__imagen-robot" />
+            <div class="container__informaciones">
+                <img src="./img/trophy.png" alt="Icono de trofeo" />
+                 <div class="container__texto">
+                    <h1><span class="container__texto-azul">Correcto!</span></h1>
+                    <!-- tamaño de texto h1 siedo el mayor - h5 siendo el mas peque
+                         tambien sirven para modificar textos, si algo esta especificado en ese tamaño
+                         puedes declarar cambios para todo lo q este espeficidado de h1-h5 -->
+                    <h2>Descubriste el número secreto!</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- etiqueta script incluir el codigo js en este archivo html, etiqueta atributo="nombre del archivo"
+        //atributo src de oigen-->
+    <script src="app.js"></script>
+</body>
+</html>
